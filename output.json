@@ -1,0 +1,23 @@
+{
+  "invoice_1.txt": {
+    "class": "Invoice",
+    "invoice_number": "INV-1001",
+    "date": "2025-01-15",
+    "company": "ACME Ltd.",
+    "total_amount": 350.5
+  },
+  "resume_1.txt": {
+    "class": "Resume",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "123-456-7890",
+    "experience_years": 8
+  },
+  "utility_1.txt": {
+    "class": "Utility Bill",
+    "account_number": "ACC-7788",
+    "date": "2025-01-05",
+    "usage_kwh": 420.0,
+    "amount_due": 87.45
+  }
+}

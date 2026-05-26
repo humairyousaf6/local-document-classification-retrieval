@@ -1,0 +1,6 @@
+PyMuPDF>=1.24,<2
+pypdf>=4,<5
+sentence-transformers>=3,<4
+numpy>=1.26,<3
+torch>=2.2,<3
+faiss-cpu>=1.8,<2; platform_system != "Windows"
